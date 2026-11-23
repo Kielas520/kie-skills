@@ -1,3 +1,9 @@
+## [kie-onepager-review 0.2.0] - 2026-11-23
+
+### Changed
+
+- 用户明确要求修改 one-pager 时，按要求直接修改；仅要求审查时保留审查反馈。
+
 ## [kie-onepager-review 0.1.0] - 2026-11-20
 
 ### Added

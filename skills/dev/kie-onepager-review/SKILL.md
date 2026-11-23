@@ -1,9 +1,9 @@
 ---
 name: kie-onepager-review
-description: 提供 one-pager 模板并审查开发者撰写的 one-pager，检验其是否真正吃透需求、改动范围与技术权衡，并引导开发者优化出精炼、给人看的 one-pager。当用户说「我要写 one-pager」「审一下我的 one-pager」「看看我这个方案想清楚没有」「帮我把关这份 one-pager 能不能发给别人看」时使用。不适用：代写完整方案文档（用 kie-dev-solution）、按已确认设计写代码（用 kie-dev-exec）、代码或 PR 评审（用 kie-dev-review）、通用文档润色与排版（用 kie-doc-style）。
+description: 提供 one-pager 模板，审查开发者撰写的 one-pager，并按用户要求修改 one-pager，检验需求、改动范围与技术权衡是否清楚，引导收敛出精炼、给人看的文档。当用户说「我要写 one-pager」「审一下我的 one-pager」「修改我的 one-pager」「看看我这个方案想清楚没有」「帮我把关这份 one-pager 能不能发给别人看」时使用。不适用：代写完整方案文档（用 kie-dev-solution）、按已确认设计写代码（用 kie-dev-exec）、代码或 PR 评审（用 kie-dev-review）、通用文档润色与排版（用 kie-doc-style）。
 metadata:
   author: kielas
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # One-pager 理解度审查
@@ -11,7 +11,7 @@ metadata:
 在开发动手前，投放 one-pager 模板给开发者填写，并通过审查检验开发者是否真正吃透需求、改动与权衡，最终收敛出一份**精炼、给人看的** one-pager。
 
 **核心原则**：
-- **不代写**：不替开发者填内容或直接改写结论，只指出逻辑断层与模糊边界，让开发者自己想清楚。
+- **按用户要求操作**：只要求审查时，指出逻辑断层与模糊边界，让开发者自己思考；明确要求修改时，直接按要求修改 one-pager。
 - **不过拟合**：one-pager 最忌讳堆料和冗长。只要核心逻辑自洽、关键取舍和影响边界清楚、给人能看懂就立刻收手，不把 one-pager 逼成事无巨细的设计文档。
 
 ## 子能力
@@ -20,16 +20,20 @@ metadata:
 | --- | --- |
 | 投放模板 | 将 [assets/one-pager.md](assets/one-pager.md) 复制到任务根目录 `one-pager.md`，等用户填写 |
 | 理解度审查 | 对照 5 个核心维度指出逻辑漏洞、缺失项与关键追问 |
+| 修改文档 | 按用户明确要求修改现有 one-pager |
 | 引导收敛 | 确认核心到位后即止，提示用户可发给团队评审 |
 
 ## 流程
 
 ### 1. 投放模板或读取现有内容
 
-- 当用户说「我要写 one-pager」或任务根目录尚无 `one-pager.md` 且用户未提供内容时：将 [assets/one-pager.md](assets/one-pager.md) 复制到**任务根目录**下的 `one-pager.md`，提示用户自行填写完成后再来找你审查。
-- 若用户已填写任务根目录的 `one-pager.md`，或直接贴出内容/指定路径，读取并进入审查。
+- 当用户说「我要写 one-pager」，或任务根目录尚无 `one-pager.md` 且用户未提供内容或指定路径时：将 [assets/one-pager.md](assets/one-pager.md) 复制到**任务根目录**下的 `one-pager.md`，提示用户自行填写完成后再来找你审查。
+- 若用户已填写任务根目录的 `one-pager.md`，或直接贴出内容/指定路径，读取内容；按用户要求审查或修改。
+- 用户明确要求修改时，直接修改指定文档或提供修改后的文本，按要求保留其他内容；仅要求审查时，不直接改写文档。
 
 ### 2. 对照 5 个核心维度做克制审查
+
+用户要求审查时执行本步骤及后续反馈、收敛步骤。
 
 按以下 5 项检查核心是否到位（**抓大放小，不抠无关紧要的细节**）：
 

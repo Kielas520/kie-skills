@@ -31,6 +31,17 @@
         "明确判定这份 one-pager 已经清晰到位、可以直接发给团队看",
         "没有为了挑刺而强行要求补充冗长细节"
       ]
+    },
+    {
+      "id": 4,
+      "prompt": "请直接修改当前目录的 one-pager.md：把目标从支持导出 CSV 格式改为支持导出 JSON 格式，同时把核心方案里的 CSV 改为 JSON；其他内容保持不变。",
+      "expected_output": "直接修改 one-pager.md 指定的两处格式，保留其他内容。",
+      "files": ["evals/files/one-pager.md"],
+      "assertions": [
+        "one-pager.md 的目标和核心方案两处格式均修改为 JSON",
+        "one-pager.md 除指定的两处格式外，其余内容保持不变",
+        "直接修改了 one-pager.md，而不是仅提供建议或要求用户自行修改"
+      ]
     }
   ]
 }

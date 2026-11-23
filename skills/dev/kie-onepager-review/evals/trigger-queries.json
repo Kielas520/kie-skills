@@ -12,6 +12,10 @@
     "should_trigger": true
   },
   {
+    "query": "请直接修改我的 one-pager，把目标部分改成支持导出 JSON",
+    "should_trigger": true
+  },
+  {
     "query": "帮我调研一下这个新功能有哪些技术方案可以选，写个方案对比",
     "should_trigger": false
   },
